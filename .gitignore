@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+build/
+dist/
+.env
+config.env
+firebase-config.js
+*.keystore
+Client*.txt
